@@ -1,1 +1,1 @@
-foot
+wiki is under construction
